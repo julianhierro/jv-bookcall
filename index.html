@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Jacked Vegans</title>
+<link rel="icon" href="assets/icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+<script src="assets/pixel.js?v=1"></script>
+<style>
+:root{--green:#05aa00;--green2:#4CAF50;--bg:#0b0c0b;--panel:#121512;--line:rgba(255,255,255,.10);--muted:#9aa19a;--ink:#f1f3f1}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:hidden}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.hero{position:relative;padding:64px 0 40px;text-align:center}
+.hero::before{content:"";position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:680px;height:480px;max-width:120vw;background:radial-gradient(ellipse at center,rgba(5,170,0,.20),transparent 65%);pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
+.brand{display:inline-flex;align-items:center;gap:9px;font:800 14px/1 Montserrat,sans-serif;letter-spacing:.04em;color:#fff;margin-bottom:30px}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+.eyebrow{display:inline-block;background:rgba(5,170,0,.12);border:1px solid rgba(76,175,80,.32);color:var(--green2);font:700 12px/1 Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:22px}
+h1{font-family:Montserrat,sans-serif;font-weight:900;font-size:clamp(2rem,6.4vw,3.2rem);line-height:1.08;letter-spacing:-.01em}
+h2{font-family:Montserrat,sans-serif;font-weight:900;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;margin-bottom:8px}
+.subhead{font-size:clamp(1.02rem,2.4vw,1.22rem);color:#c8cdc8;max-width:600px;margin:22px auto 0}
+.ph{outline:1px dashed rgba(255,200,0,.6);outline-offset:4px;color:#ffd75e}
+.hero-photo{display:block;width:100%;max-width:430px;height:auto;margin:30px auto 4px;border-radius:18px;border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 54px rgba(0,0,0,.55)}
+.optin{display:flex;flex-direction:column;gap:10px;max-width:520px;margin:30px auto 12px}
+.optin input{width:100%;background:#0d0f0d;border:1px solid #2b302b;border-radius:11px;padding:16px 17px;color:#fff;font:500 1rem Inter,sans-serif}
+.optin input:focus{outline:none;border-color:var(--green2);box-shadow:0 0 0 3px rgba(76,175,80,.18)}
+.optin .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.optin button{width:100%;background:var(--green);color:#04140a;border:0;border-radius:11px;padding:16px 26px;font:800 1rem Montserrat,sans-serif;cursor:pointer}
+.optin button:hover{background:#06c400}.optin button:disabled{opacity:.6;cursor:default}
+.microcopy{font-size:.86rem;color:var(--muted);max-width:520px;margin:0 auto}
+.form-msg{max-width:520px;margin:6px auto 0;font-size:.92rem;min-height:1.2em;color:#ff8f8f}
+section.block{padding:36px 0}
+.sec-label{font:800 12px/1 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--green2);margin-bottom:14px;display:inline-block}
+.days{display:flex;flex-direction:column;gap:12px;margin-top:22px}
+.day{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.day .n{font:900 .78rem/1 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--green2);margin-bottom:8px}
+.day p{color:#d4d9d4}
+.cta-block{text-align:center;padding:20px 0 18px}
+.ps{text-align:left;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:12px;padding:22px 24px;margin:18px 0 0;color:#d4d9d4}
+.ps .lbl{font:800 .8rem/1 Montserrat,sans-serif;letter-spacing:.08em;color:var(--green2);display:block;margin-bottom:8px}
+.ps a{color:var(--green2);font-weight:700}
+.confirm{margin:26px auto 0;max-width:560px;background:var(--panel);border:1px solid rgba(76,175,80,.4);border-radius:12px;padding:14px 18px;color:#d4d9d4}
+.mailbtns{display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.mailbtns a{background:#1a1e1a;border:1px solid #2b302b;color:#fff;text-decoration:none;border-radius:10px;padding:11px 18px;font:700 .92rem Inter,sans-serif}
+.lead{padding:14px 0}.lead p{font-size:1.08rem;color:#d4d9d4;margin:0 0 14px}.lead strong{color:#fff}
+.tasks{padding:18px 0}.tasks h2{margin-bottom:18px}
+.task{display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:14px}
+.task .n{flex:none;width:36px;height:36px;border-radius:9px;background:rgba(5,170,0,.14);color:var(--green2);font:900 1.05rem/36px Montserrat,sans-serif;text-align:center}
+.task h3{font:800 1.08rem/1.3 Montserrat,sans-serif;color:#fff;margin-bottom:8px}
+.task p{color:#cbd0cb;margin-bottom:8px}.task b{color:#fff}
+.warn{background:rgba(224,122,122,.07);border:1px solid rgba(224,122,122,.35);border-radius:14px;padding:22px;margin:10px 0 18px}
+.warn h3{font:800 1.05rem Montserrat,sans-serif;color:#ff9a9a;margin-bottom:10px}.warn p{color:#d4d9d4;margin-bottom:10px}
+.book{text-align:center;background:var(--panel);border:1px solid rgba(76,175,80,.4);border-radius:14px;padding:26px 22px;margin:10px 0 8px}
+.book p{color:#fff;font-weight:600;font-size:1.08rem;margin-bottom:16px}
+.bookbtn{display:inline-block;background:var(--green);color:#04140a;text-decoration:none;border-radius:11px;padding:15px 26px;font:800 1rem Montserrat,sans-serif}
+footer{text-align:center;color:#6c726c;font-size:.82rem;padding:40px 0 50px}
+@media(max-width:560px){.hero{padding:44px 0 30px}}
+</style>
+<script>window.JV_BAKED_AT="";</script>
+<script>window.JV_EDITOR_EARLY={ site:"bookcall", page:1, pwKey:"jv", api:"https://jv-dashboard-chi.vercel.app/api/content" };</script>
+<style>html.jv-hold body,html.jv-pending body{visibility:hidden}</style>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var editing = p.get("edit") === "1" || p.get("view") === "preview" || p.get("mecanvas") === "1";
+  try { if (window.self !== window.top) editing = true; } catch (e) { editing = true; }
+  if (editing) {
+    // editor.js clears jv-pending in reveal(), once published edits AND any local
+    // draft have been applied. Without this the editor showed the old file first.
+    document.documentElement.classList.add("jv-pending");
+    setTimeout(function () { document.documentElement.classList.remove("jv-pending"); }, 4000);
+    return;
+  }
+  var cfg = window.JV_EDITOR_EARLY || null;  // set just below, before this runs
+  // Hold the paint only when the last visit found the store ahead of this file —
+  // i.e. someone published and it hasn't been baked back in yet. In the normal
+  // case (file is current) nothing is hidden and the page paints immediately.
+  // Hold unless the last check proved THIS build is already current. Keyed by the
+  // bake stamp, so a redeploy invalidates it automatically.
+  window.__jvFreshKey = "jv-fresh:" + (cfg ? cfg.site : "");
+  var stamp = window.JV_BAKED_AT || "none";
+  var knownCurrent = false;
+  try {
+    var hasCache = !!localStorage.getItem("jv-edits:" + (cfg ? cfg.site : ""));
+    // Cached edits mean this file is behind the published copy, whatever any
+    // older freshness flag claims. Hold either way — the replay is synchronous.
+    knownCurrent = !hasCache && localStorage.getItem(window.__jvFreshKey) === stamp;
+  } catch (e) {}
+  var release = function () { document.documentElement.classList.remove("jv-hold"); };
+  window.__jvRelease = release;
+  if (!knownCurrent) {
+    document.documentElement.classList.add("jv-hold");
+    setTimeout(release, 3000);               // only a first-ever visit waits here; every later
+                                             // visit replays from cache and never holds at all
+  }
+  window.__jvFresh = cfg ? fetch(cfg.api + "?site=" + encodeURIComponent(cfg.site) + "&page=" + (cfg.page || 1) + "&t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .catch(function () { return null; }) : Promise.resolve(null);
+})();
+</script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span> JACKED VEGANS</div>
+    <div class="eyebrow ph">[Eyebrow: your words]</div>
+    <h1 class="ph">[Headline: your words]</h1>
+    <img class="hero-photo" src="assets/julian-eileen.jpg" alt="Julian &amp; Eileen, the coaches behind Jacked Vegans" width="940" height="626">
+    <p class="subhead ph">[Subheadline: your words]</p>
+
+    <div data-noedit>
+      <form class="optin" onsubmit="return jvSubmit(event,'top')">
+        <input type="text" name="fname" required autocomplete="given-name" placeholder="First name">
+        <input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="Your best email">
+        <input type="text" name="company" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <button type="submit">Send Me Day 1 →</button>
+      </form>
+      <p class="form-msg" id="msg-top"></p>
+    </div>
+    <p class="microcopy">It's completely free. Unsubscribe in one click, anytime.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="block">
+    <div class="sec-label ph">[Section label: your words]</div>
+    <h2 class="ph">[Section heading: your words]</h2>
+    <div class="days">
+      <div class="day"><div class="n">Day 1</div><p>bulk or cut? (10-second test)</p><p>want to trade bodies?</p></div>
+      <div class="day"><div class="n">Day 2</div><p>the calorie calculator we use with clients</p><p>80 lbs down after a psychic reading</p></div>
+      <div class="day"><div class="n">Day 3</div><p>the biggest mistake vegans make</p><p>50+, desk job at NASA, shredded</p></div>
+      <div class="day"><div class="n">Day 4</div><p>my 24 favorite plant-based protein sources</p><p>can't gain muscle as a vegan?</p></div>
+      <div class="day"><div class="n">Day 5</div><p>keto, fasting, detoxes: what they all share</p><p>"I would've paid double"</p></div>
+      <div class="day"><div class="n">Day 6</div><p>why you eat when you're not hungry</p><p>what happens on the fitness audit call</p></div>
+      <div class="day"><div class="n">Day 7</div><p>quick question before I wrap up</p><p>101 lbs down, then her first physique show</p></div>
+    </div>
+  </section>
+
+  <section class="cta-block">
+    <div data-noedit>
+      <form class="optin" onsubmit="return jvSubmit(event,'bottom')">
+        <input type="text" name="fname" required autocomplete="given-name" placeholder="First name">
+        <input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="Your best email">
+        <input type="text" name="company" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <button type="submit">Send Me Day 1 →</button>
+      </form>
+      <p class="form-msg" id="msg-bottom"></p>
+    </div>
+    <div class="ps">
+      <span class="lbl">P.S.</span>
+      Want us to set all of this up for you so you can focus on doing the plan? <a class="bookcall" href="https://api.leadconnectorhq.com/widget/booking/nx3GsAQDVQlLhMIsmjFx" target="_blank" rel="noopener">Apply for 1:1 coaching here.</a>
+    </div>
+  </section>
+</div>
+
+<footer>© Jacked Vegans · You can unsubscribe anytime, in one click.</footer>
+
+<script>window.JV_EDITOR={ site:"bookcall", page:1, pwKey:"jv", api:"https://jv-dashboard-chi.vercel.app/api/content" };</script>
+<script>
+(function () {
+  if (!document.body) return;
+  var SKIP = { SCRIPT:1, STYLE:1, NOSCRIPT:1, TEMPLATE:1, BR:1, LINK:1, META:1, HEAD:1 };
+  var SVG = "http://www.w3.org/2000/svg";
+  function skip(el) {
+    return !!(SKIP[el.tagName]
+      || (el.namespaceURI === SVG && el.tagName.toLowerCase() !== "svg")
+      || (el.closest && el.closest(".jv-toolbar, .jv-launcher"))
+      || (el.closest && el.closest("[data-noedit]")));
+  }
+  var n = 0;
+  Array.prototype.forEach.call(document.body.querySelectorAll("*"), function (el) {
+    if (skip(el)) return;
+    if (!el.hasAttribute("data-eid")) el.setAttribute("data-eid", "e" + (++n));
+  });
+  var BLOCKSEL = "address,article,aside,blockquote,dd,details,div,dl,dt,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,li,main,nav,ol,p,pre,section,summary,table,tbody,td,th,thead,tr,ul";
+  function isTextLeaf(el) {
+    if (skip(el)) return false;
+    if (!(el.textContent || "").replace(/\s+/g, " ").trim()) return false;
+    if (el.querySelector(BLOCKSEL)) return false;
+    var anchors = el.querySelectorAll("a");
+    if (anchors.length) {
+      var clone = el.cloneNode(true);
+      Array.prototype.forEach.call(clone.querySelectorAll("a"), function (a) { if (a.parentNode) a.parentNode.removeChild(a); });
+      if (!(clone.textContent || "").replace(/\s+/g, " ").trim()) return false;
+    }
+    return true;
+  }
+  (function walk(el) {
+    var c = el.children;
+    for (var i = 0; i < c.length; i++) {
+      var child = c[i];
+      if (skip(child)) continue;
+      if (isTextLeaf(child)) child.setAttribute("data-etext", "1");
+      else walk(child);
+    }
+  })(document.body);
+  Array.prototype.forEach.call(document.body.querySelectorAll("[data-eid]:not([data-etext])"), function (el) {
+    if (skip(el) || el.closest("[data-etext]")) return;
+    Array.prototype.slice.call(el.childNodes).forEach(function (node) {
+      if (node.nodeType === 3 && node.nodeValue && node.nodeValue.replace(/\s+/g, " ").trim()) {
+        var span = document.createElement("span");
+        span.setAttribute("data-eid", "e" + (++n));
+        span.setAttribute("data-etext", "1");
+        node.parentNode.replaceChild(span, node);
+        span.appendChild(node);
+      }
+    });
+  });
+})();
+</script>
+<script>
+/* ── fast path ────────────────────────────────────────────────────────────
+   The HTML above already contains every published edit (baked at deploy time),
+   so a visitor needs no editor and no API call — the page you see first paint
+   IS the final page. The editor is fetched only when you're editing.
+   If something was published after this file was baked, the tiny check at the
+   bottom pulls it in; normally it matches and nothing moves.
+------------------------------------------------------------------------- */
+(function () {
+  var p = new URLSearchParams(location.search);
+  var editing = p.get("edit") === "1" || p.get("view") === "preview" || p.get("mecanvas") === "1";
+  try { if (window.self !== window.top) editing = true; } catch (e) { editing = true; }
+
+  if (editing) {
+    var l = document.createElement("link");
+    l.rel = "stylesheet"; l.href = "editor.css?v=4";
+    document.head.appendChild(l);
+    var s = document.createElement("script");
+    s.src = "editor.js?v=9";
+    document.body.appendChild(s);
+    document.querySelectorAll(".faq details").forEach(function (d) { d.open = true; });
+    return;
+  }
+
+  var cfg = window.JV_EDITOR || {};
+  if (!cfg.api || !cfg.site) { if (window.__jvRelease) window.__jvRelease(); return; }
+  var baked = window.JV_BAKED_AT || "";
+  var CACHE = "jv-edits:" + cfg.site;
+
+  var ATTR_OK = ["href","target","rel","data-buy","src","alt"];
+  var byEid = function (id) { return id ? document.querySelector('[data-eid="' + id + '"]') : null; };
+
+  // Same order the editor applies them in: patch, insert, reorder, attrs, remove.
+  function applyAll(edits) {
+    if (!Array.isArray(edits)) return;
+    var patches = [], inserts = [], reorders = [], removals = [], css = [], attrs = [];
+    edits.forEach(function (e) {
+      if (!e) return;
+      if (e.css && e.eid && e.props && (e.d === "m" || e.d === "d")) css.push(e);
+      else if (e.insert) inserts.push(e);
+      else if (e.reorder) reorders.push(e);
+      else if (e.removed && e.eid) removals.push(e.eid);
+      else if (e.attrs && e.eid) attrs.push(e);
+      else if (e.eid) patches.push(e);
+    });
+    patches.forEach(function (e) {
+      var el = byEid(e.eid); if (!el) return;
+      if (typeof e.html === "string") el.innerHTML = e.html;
+      if (typeof e.style === "string") el.setAttribute("style", e.style);
+    });
+    inserts.forEach(function (e) {
+      if (!e.id || typeof e.html !== "string" || byEid(e.id)) return;
+      var tmp = document.createElement("div"); tmp.innerHTML = e.html.trim();
+      var node = tmp.firstElementChild; if (!node) return;
+      var after = byEid(e.afterEid), parent = byEid(e.parentEid);
+      if (after && after.parentNode) after.parentNode.insertBefore(node, after.nextSibling);
+      else if (parent) parent.appendChild(node);
+    });
+    reorders.forEach(function (e) {
+      var c = byEid(e.eid); if (!c || !Array.isArray(e.order)) return;
+      e.order.forEach(function (id) { var ch = byEid(id); if (ch && ch.parentElement === c) c.appendChild(ch); });
+    });
+    attrs.forEach(function (e) {
+      var el = byEid(e.eid); if (!el) return;
+      var gone = (e.attrs["-removed"] || "").split(",");
+      Object.keys(e.attrs).forEach(function (k) {
+        if (k === "-removed" || ATTR_OK.indexOf(k) === -1) return;
+        el.setAttribute(k, e.attrs[k]);
+      });
+      gone.forEach(function (k) { if (k && ATTR_OK.indexOf(k) !== -1) el.removeAttribute(k); });
+    });
+    removals.forEach(function (id) { var el = byEid(id); if (el && el.parentNode) el.parentNode.removeChild(el); });
+    if (css.length) {
+      var sheet = "", media = { m: "@media (max-width:767px)", d: "@media (min-width:1024px)" };
+      ["m", "d"].forEach(function (k) {
+        var items = css.filter(function (c) { return c.d === k; });
+        if (!items.length) return;
+        sheet += media[k] + "{";
+        items.forEach(function (c) {
+          sheet += '[data-eid="' + c.eid + '"]{';
+          Object.keys(c.props).forEach(function (p) { sheet += p + ":" + c.props[p] + " !important;"; });
+          sheet += "}";
+        });
+        sheet += "}";
+      });
+      if (sheet) { var st = document.createElement("style"); st.textContent = sheet; document.head.appendChild(st); }
+    }
+  }
+
+  // ── 1. replay the cached copy synchronously, before the browser paints ──
+  var cached = null;
+  try { cached = JSON.parse(localStorage.getItem(CACHE) || "null"); } catch (e) {}
+  if (cached && Array.isArray(cached.edits) && (!baked || cached.updatedAt > baked)) {
+    try { applyAll(cached.edits); } catch (e) {}
+  }
+  // Release the paint-hold here ONLY if the cache gave us the current copy.
+  // On a cold visit (no cache yet — i.e. every first-time visitor, which on a
+  // thank-you page is everyone) releasing here paints the file's OLD copy and the
+  // revalidation below then swaps it in front of them. That was the flash. With no
+  // cache we keep holding until the fetch lands, or the 3s safety net fires.
+  if (cached && Array.isArray(cached.edits)) { if (window.__jvRelease) window.__jvRelease(); }
+
+  // ── 2. revalidate in the background; only touch the page if it changed ──
+  (window.__jvFresh || Promise.resolve(null))
+    .then(function (d) {
+      if (d && (!d.updatedAt || !Array.isArray(d.edits) || !d.edits.length)) { try { localStorage.setItem(window.__jvFreshKey, window.JV_BAKED_AT || 'none'); } catch (e) {} return; }
+      if (!d) return;
+      var current = baked && d.updatedAt <= baked;
+      try {
+        if (current) { localStorage.setItem(window.__jvFreshKey, baked); localStorage.removeItem(CACHE); }
+        else { localStorage.setItem(CACHE, JSON.stringify({ updatedAt: d.updatedAt, edits: d.edits })); }
+      } catch (e) {}
+      if (current) return;                          // the file is already right
+      if (cached && cached.updatedAt === d.updatedAt) return;   // already replayed from cache
+      applyAll(d.edits);
+    })
+    .catch(function () {})
+    .then(function () { if (window.__jvRelease) window.__jvRelease(); });
+})();
+</script>
+<script>
+/* Views (and opt-ins) -> JV Control Center pageview tracking, key "bookcall". ?jvtest=1 logs to "bookcall-test". Never counts edit sessions or frames. */
+var JVQ = new URLSearchParams(location.search);
+var JV_OFF = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && JVQ.get('jvtest') !== '1' || JVQ.get('edit') === '1' || JVQ.get('view') === 'preview' || window.self !== window.top;
+function jvVid() { try { var v = localStorage.getItem('jv_vid'); if (!v) { v = 'v' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); localStorage.setItem('jv_vid', v); } return v; } catch (e) { return ''; } }
+function jvLog(ev) {
+  if (JV_OFF) return;
+  var u = 'https://jv-dashboard-chi.vercel.app/api/pageview?p=bookcall' + (JVQ.get('jvtest') === '1' ? '-test' : '') + '&e=' + ev + '&v=' + encodeURIComponent(jvVid());
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (JVQ.get(k)) u += '&' + k + '=' + encodeURIComponent(JVQ.get(k)); });
+  if (!(navigator.sendBeacon && navigator.sendBeacon(u))) new Image().src = u;
+}
+jvLog('view');
+
+function jvSubmit(e, which) {
+  e.preventDefault();
+  var f = e.target, msg = document.getElementById('msg-' + which), btn = f.querySelector('button');
+  var name = f.fname.value.trim(), email = f.email.value.trim();
+  msg.textContent = '';
+  if (!name) { msg.textContent = 'Please enter your first name.'; f.fname.focus(); return false; }
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = 'Please enter a valid email.'; f.email.focus(); return false; }
+  btn.disabled = true; var label = btn.textContent; btn.textContent = 'Sending…';
+  var body = { first_name: name, email: email, _hp: f.company.value };
+  ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (JVQ.get(k)) body[k] = JVQ.get(k); });
+  if (JVQ.get('jvtest') === '1') body._hp = 'test';   /* test runs never create a GHL contact */
+  fetch('https://jv-intake.julianhierro.workers.dev/signup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+    .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { if (!r.ok || !d.ok) throw new Error(d.error || ''); }); })
+    .then(function () {
+      jvLog('optin');
+      try { if (window.jvTrack) jvTrack('Lead', { content_name: 'Book a Call email sign-up' }); } catch (x) {}
+      location.href = 'thanks/?name=' + encodeURIComponent(name) + (JVQ.get('jvtest') === '1' ? '&jvtest=1' : '');
+    })
+    .catch(function (err) { msg.textContent = err.message || 'Something went wrong. Please try again.'; btn.disabled = false; btn.textContent = label; });
+  return false;
+}
+</script>
+</body>
+</html>
