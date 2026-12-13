@@ -57,6 +57,15 @@ section.block{padding:36px 0}
 .book{text-align:center;background:var(--panel);border:1px solid rgba(76,175,80,.4);border-radius:14px;padding:26px 22px;margin:10px 0 8px}
 .book p{color:#fff;font-weight:600;font-size:1.08rem;margin-bottom:16px}
 .bookbtn{display:inline-block;background:var(--green);color:#04140a;text-decoration:none;border-radius:11px;padding:15px 26px;font:800 1rem Montserrat,sans-serif}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.pr{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pr img{display:block;width:100%;height:auto;background:#0d0f0d}
+.pr figcaption{padding:14px 16px;color:#d4d9d4;font-size:.98rem}
+.about{display:flex;gap:18px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about img{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid rgba(76,175,80,.5)}
+.about p{color:#d4d9d4;font-size:1.06rem}
+.thanks-pad{}
+@media(max-width:560px){.proof{grid-template-columns:1fr}.about{flex-direction:column;text-align:center}}
 footer{text-align:center;color:#6c726c;font-size:.82rem;padding:40px 0 50px}
 @media(max-width:560px){.hero{padding:44px 0 30px}}
 </style>
@@ -107,71 +116,23 @@ footer{text-align:center;color:#6c726c;font-size:.82rem;padding:40px 0 50px}
 <div class="wrap">
   <header class="hero">
     <div class="brand"><span class="dot"></span> JACKED VEGANS</div>
-    <div class="eyebrow">✅ You're on the list</div>
-    <h1>You're In. Now Don't Blow It In The Next 60 Seconds.</h1>
-    <p class="subhead">Seriously. Your spot on the list is confirmed… but whether you ever actually see a single email is now entirely up to you. Read this. All of it. It takes 60 seconds and it matters more than you think.</p>
-    <p class="confirm" data-noedit id="confirm">📬 Day 1 is on its way — check your inbox in the next few minutes (peek in Promotions / Spam too).</p>
-    <div class="mailbtns" data-noedit>
-      <a href="https://mail.google.com/mail/u/0/#search/from%3Ajackedvegans.com" target="_blank" rel="noopener">📨 Open Gmail</a>
-      <a href="https://outlook.live.com/mail/0/" target="_blank" rel="noopener">📨 Open Outlook</a>
-    </div>
+    <h1>You're in. Day 1 is on its way.</h1>
   </header>
-
   <section class="lead">
-    <p>First — welcome.</p>
-    <p>I'm excited. You should be too.</p>
-    <p>But here's the cold, unglamorous truth nobody warns you about:</p>
-    <p><strong>Your email provider is about to try to kill our relationship before it even starts.</strong></p>
-    <p>Gmail, Outlook, Apple — they're all standing at the door of your inbox like overzealous bouncers, and they've decided that a fun daily email from some Australian-adjacent vegan fitness guy is "promotional."</p>
-    <p>Which means Day 1 is at serious risk of getting dumped in Promotions, Spam, or some dark inbox dungeon you check twice a year.</p>
-    <p>I refuse to let that happen.</p>
-    <p>So I need you to do two tiny things, right now, before you close this tab and forget.</p>
+    <p>Look for an email from Julian Hierro (julian@jackedvegans.com) with the subject "bulk or cut? (10-second test)".</p>
+    <p>If it's not in your inbox in a few minutes, check spam or promotions and drag it to your main inbox. That way you won't miss the calculator tomorrow.</p>
+    <p>When you've read it, hit reply and tell me whether you're cutting or bulking.</p>
   </section>
-
-  <section class="tasks">
-    <h2>Your 60-second checklist</h2>
-    <div class="task"><div class="n">1</div><div>
-      <h3>Drag me into the Primary inbox.</h3>
-      <p>Go find my first email (it's landing in the next few minutes — check Promotions or Spam if it's not in Primary yet).</p>
-      <p><b>Gmail:</b> drag it from "Promotions" into "Primary." (On your phone: open it, tap the three dots → "Move to → Primary.")</p>
-      <p><b>Apple Mail / Outlook:</b> add my address to your contacts, or mark it "Not Junk."</p>
-      <p>This tells your inbox, "Oi — I actually want these," and it'll start delivering them properly.</p>
-    </div></div>
-    <div class="task"><div class="n">2</div><div>
-      <h3>Hit reply and send me a word. Any word.</h3>
-      <p>Once you've found that first email, just reply to it. You don't have to write an essay. "Hi" works. "Let's go" works. Telling me your #1 fitness goal works even better (and I read these).</p>
-      <p>Why? Because when you reply, you tell the email gods that you and I are friends — and friends' emails don't go to spam. One reply does more for your deliverability than almost anything else.</p>
-    </div></div>
-  </section>
-
-  <section class="warn">
-    <h3>⚠️ Now I stop being nice</h3>
-    <p>If you don't do those two things, here's what happens:</p>
-    <p>The spam filters win. My emails quietly vanish into a folder you never open. You get nothing, you learn nothing, and you wonder why that vegan guy "ghosted" you.</p>
-    <p>And eventually — because I keep my list clean — I'll notice you've never opened or replied to a single thing…</p>
-    <p>…and I'll quietly remove you. For good. Blocked. Banished. Gone. 🪦</p>
-    <p>(I know, I know — "Julian, that's so dramatic." Yes. But a clean, engaged list is how I keep landing in inboxes at all. People who never engage drag everyone else down. So I cut them loose. Nothing personal — okay, slightly personal.)</p>
-    <p>So don't be that person. Be the person who dragged the email over, fired off a one-word reply, and is now going to actually get every email.</p>
-  </section>
-
-  <section class="lead">
-    <p>That's it. Two tasks. Sixty seconds.</p>
-    <p>Then you're locked in and I'll take it from here.</p>
-    <p>Go check your inbox for Day 1 — it's either there now or moments away. And reply to it. I'll be waiting. 😈</p>
-    <p>— Julian</p>
-  </section>
-
+  <div class="mailbtns" data-noedit>
+    <a href="https://mail.google.com/mail/u/0/#search/from%3Ajackedvegans.com" target="_blank" rel="noopener">Open Gmail</a>
+    <a href="https://outlook.live.com/mail/0/" target="_blank" rel="noopener">Open Outlook</a>
+  </div>
   <section class="book">
-    <p>Want us to set all of this up for you so you can focus on doing the plan?</p>
-    <a class="bookbtn" href="https://api.leadconnectorhq.com/widget/booking/nx3GsAQDVQlLhMIsmjFx" target="_blank" rel="noopener">Book your free fitness audit here.</a>
-  </section>
-
-  <section class="ps">
-    <span class="lbl">P.S.</span>
-    If Day 1 isn't in your inbox in 5 minutes, check Promotions and Spam — it's almost certainly there, sulking. Drag it to Primary, reply, and we're officially in business.
+    <p>Want a plan built for you?</p>
+    <a class="bookbtn" href="https://api.leadconnectorhq.com/widget/booking/nx3GsAQDVQlLhMIsmjFx" target="_blank" rel="noopener">Book a free fitness audit</a>
   </section>
 </div>
-<footer>© Jacked Vegans · You can unsubscribe anytime, in one click.</footer>
+<footer>© Jacked Vegans</footer>
 
 <script>window.JV_EDITOR={ site:"bookcall-thanks", page:1, pwKey:"jv", api:"https://jv-dashboard-chi.vercel.app/api/content" };</script>
 <script>
