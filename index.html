@@ -402,7 +402,8 @@ function jvSubmit(e, which) {
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = 'Please enter a valid email.'; f.email.focus(); return false; }
   btn.disabled = true; var label = btn.textContent; btn.textContent = 'Sending…';
   var body = { first_name: name, email: email, _hp: f.company.value };
-  ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (JVQ.get(k)) body[k] = JVQ.get(k); });
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) { if (JVQ.get(k)) body[k] = JVQ.get(k); });
+  try { var rh = document.referrer ? new URL(document.referrer).hostname : ''; if (rh && rh !== location.hostname) body.ref = rh; } catch (er) {}
   if (JVQ.get('jvtest') === '1') body._hp = 'test';   /* test runs never create a GHL contact */
   fetch('https://jv-intake.julianhierro.workers.dev/signup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
     .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { if (!r.ok || !d.ok) throw new Error(d.error || ''); }); })
