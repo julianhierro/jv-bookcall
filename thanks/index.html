@@ -54,6 +54,27 @@ section.block.about{display:flex;gap:18px;align-items:center;background:var(--ca
 .book{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 22px;margin:34px auto 8px;max-width:620px}
 .book p{color:var(--ink);font-weight:800;font-size:20px;margin-bottom:16px}
 footer{text-align:center;font-size:13px;color:var(--muted);padding:40px 20px 50px}
+.eyebrow{display:inline-block;background:var(--hl);color:var(--gd);font-weight:800;font-size:13px;letter-spacing:.04em;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.conf{max-width:560px;margin:22px auto 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:15.5px;color:#33372f}
+.punch{font-weight:800;font-size:19px!important;color:var(--ink)!important}
+.warn{color:#b91c1c;font-weight:700}
+.checklist{max-width:620px;margin:30px auto 0;display:flex;flex-direction:column;gap:14px}
+.sec-label,.stick .label{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gd)}
+.task{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.task .n{flex:none;width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.task h3{font-size:19px;margin-bottom:8px}
+.task p,.how{font-size:15.5px;color:#33372f}
+.how{background:var(--soft);border-radius:10px;padding:10px 12px;margin-top:8px}
+.why{margin-top:10px;color:var(--muted)!important;font-size:14.5px!important}
+.stick{max-width:620px;margin:30px auto 0;background:#fff5f5;border:1px solid #f3caca;border-radius:18px;padding:22px}
+.stick .label{color:#b91c1c;margin-bottom:10px}
+.stick p{font-size:15.5px;color:#33372f;margin-bottom:10px}
+.stick .aside{color:var(--muted);font-size:14px}
+.close-block{max-width:620px;margin:34px auto 0;text-align:center}
+.close-block .big{font-size:24px;font-weight:900;margin-bottom:10px}
+.close-block p{font-size:16.5px;color:#33372f;margin-bottom:10px}
+.close-block .sig{font-weight:800;color:var(--ink)}
+.ps{margin-top:16px;text-align:left;background:var(--soft);border-radius:14px;padding:16px 18px;font-size:15px;color:#33372f}
 @media(max-width:560px){.proof{grid-template-columns:1fr}section.block.about{flex-direction:column;text-align:center}}
 @media(min-width:760px){.top{height:110px}.top img{height:230px}.hero{padding:56px 0 64px}h1{font-size:50px}h2{font-size:34px}.subhead{font-size:20px}section.block{padding:64px 0}}
 </style>
@@ -104,17 +125,62 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:40px 20px 50p
 <div class="top"><img src="../assets/cover.png" alt="Jacked Vegans"></div>
 <div class="wrap">
   <header class="hero">
-    <h1>You're in. Day 1 is on its way.</h1>
+    <div class="eyebrow">✅ You're on the list</div>
+    <h1>You're In. Now Don't Blow It In The Next 60 Seconds.</h1>
+    <p class="subhead">Seriously. Your spot on the 7-day list is <b>confirmed</b>… but whether you ever actually see a single email is now entirely up to you. Read this. <b>All of it.</b> It takes 60 seconds and it matters more than you think.</p>
+    <div class="conf">📬 <b>Day 1 is on its way</b> — check your inbox in the next few minutes (peek in Promotions / Spam too).</div>
+    <div class="mailbtns" data-noedit>
+      <a href="https://mail.google.com/mail/u/0/#search/from%3Ajackedvegans.com" target="_blank" rel="noopener">📨 Open Gmail</a>
+      <a href="https://outlook.live.com/mail/0/" target="_blank" rel="noopener">📨 Open Outlook</a>
+    </div>
   </header>
   <section class="lead">
-    <p>Look for an email from Julian Hierro (julian@jackedvegans.com) with the subject "[DAY 1 OF 7] Your First Steps As A Jacked Vegan…".</p>
-    <p>If it's not in your inbox in a few minutes, check spam or promotions and drag it to your main inbox, so you don't miss day 2.</p>
-    <p>When you've read it, hit reply and tell me which goal you picked.</p>
+    <p>First — welcome. You just signed up to get <strong>one short email a day for 7 days</strong>, all designed to help you lose fat and build muscle on plants.</p>
+    <p>I'm excited. You should be too.</p>
+    <p>But here's the cold, unglamorous truth nobody warns you about:</p>
+    <p class="punch">Your email provider is about to try to kill our relationship before it even starts.</p>
+    <p>Gmail, Outlook, Apple — they're all standing at the door of your inbox like overzealous bouncers, and they've decided that a fun daily email from some Australian-adjacent vegan fitness guy is <span class="warn">"promotional."</span></p>
+    <p>Which means Day 1 is at serious risk of getting dumped in Promotions, Spam, or some dark inbox dungeon you check twice a year.</p>
+    <p><strong>I refuse to let that happen.</strong></p>
+    <p>So I need you to do two tiny things, right now, before you close this tab and forget.</p>
   </section>
-  <div class="mailbtns" data-noedit>
-    <a href="https://mail.google.com/mail/u/0/#search/from%3Ajackedvegans.com" target="_blank" rel="noopener">Open Gmail</a>
-    <a href="https://outlook.live.com/mail/0/" target="_blank" rel="noopener">Open Outlook</a>
-  </div>
+  <section class="checklist">
+    <div class="sec-label">Your 60-second checklist</div>
+    <div class="task">
+      <div class="n">1</div>
+      <div>
+        <h3>Drag me into the Primary inbox.</h3>
+        <p>Go find my first email (it's landing in the next few minutes — check <b>Promotions</b> or <b>Spam</b> if it's not in Primary yet).</p>
+        <div class="how"><b>Gmail:</b> drag it from "Promotions" into "Primary." <i>(On your phone: open it, tap the three dots → "Move to → Primary.")</i></div>
+        <div class="how"><b>Apple Mail / Outlook:</b> add my address to your contacts, or mark it "Not Junk."</div>
+        <p style="margin-top:10px">This tells your inbox, <strong>"Oi — I actually want these,"</strong> and it'll start delivering them properly.</p>
+      </div>
+    </div>
+    <div class="task">
+      <div class="n">2</div>
+      <div>
+        <h3>Hit reply and send me a word. Any word.</h3>
+        <p>Once you've found that first email, just reply to it. You don't have to write an essay. <b>"Hi"</b> works. <b>"Let's go"</b> works. Telling me your <b>#1 fitness goal</b> works even better (and I read these).</p>
+        <p class="why">Why? Because when you reply, you tell the email gods that you and I are friends — and friends' emails don't go to spam. One reply does more for your deliverability than almost anything else.</p>
+      </div>
+    </div>
+  </section>
+  <section class="stick">
+    <div class="label">⚠️ Now I stop being nice</div>
+    <p>If you <strong>don't</strong> do those two things, here's what happens:</p>
+    <p>The spam filters win. My emails quietly vanish into a folder you never open. You get nothing, you learn nothing, and you wonder why that vegan guy "ghosted" you.</p>
+    <p>And eventually — because I keep my list clean — I'll notice you've never opened or replied to a single thing…</p>
+    <p>…and I'll quietly remove you. For good. <b>Blocked. Banished. Gone. 🪦</b></p>
+    <p class="aside">(I know, I know — "Julian, that's so dramatic." Yes. But a clean, engaged list is how I keep landing in inboxes at all. People who never engage drag everyone else down. So I cut them loose. Nothing personal — okay, slightly personal.)</p>
+    <p>So don't be that person. <strong>Be the person who dragged the email over, fired off a one-word reply, and is now going to actually get all 7 days.</strong></p>
+  </section>
+  <section class="close-block">
+    <div class="big">That's it. Two tasks. Sixty seconds.</div>
+    <p>Then you're locked in and I'll take it from here.</p>
+    <p>Go check your inbox for Day 1 — it's either there now or moments away. And reply to it. I'll be waiting. 😈</p>
+    <p class="sig">— Julian</p>
+    <div class="ps"><b>P.S. If Day 1 isn't in your inbox in 5 minutes, check Promotions and Spam</b> — it's almost certainly there, sulking. Drag it to Primary, reply, and we're officially in business. Welcome to the 7.</div>
+  </section>
   <section class="book">
     <p>Want a plan built for you?</p>
     <a class="bookbtn" href="https://api.leadconnectorhq.com/widget/booking/nx3GsAQDVQlLhMIsmjFx" target="_blank" rel="noopener">Book a free fitness audit</a>
